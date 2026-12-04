@@ -16,14 +16,14 @@ New buyers often won't pay a store they don't know. With KetaPay escrow they don
 
 How an order goes:
 
-1. At checkout the buyer chooses "Pay with KetaPay escrow" and pays on KetaPay by card or bank transfer.
+1. At checkout the buyer chooses "Pay with KetaPay escrow" and pays on KetaPay by bank transfer. Card payments are coming soon.
 2. The order moves to **Processing**. The money is held in escrow; you ship.
 3. You mark the order delivered in KetaPay. The buyer has the inspection period you chose (3 days by default) to confirm or report a problem. If they don't respond, you can report them as unresponsive and KetaPay decides.
 4. KetaPay pays you and the order moves to **Completed**.
 
 If the buyer reports a problem, the order goes **On hold** and KetaPay handles the dispute with both of you. If KetaPay refunds the buyer, the order moves to **Refunded**. Every step adds an order note.
 
-Fees: KetaPay adds 1.5% plus VAT to what the buyer pays and takes 1.5% from your payout. Prices in your store don't change.
+Fees: one KetaPay fee per order, at your plan's rate: 2.5% + ₦200 on the Merchant plan (2.2% + ₦200 once you complete ₦50m a month), plus 7.5% VAT. Orders from ₦2,000 to ₦50m. You choose who pays it in the KetaPay dashboard (Settings > Checkout): split between the buyer and you (the default), the buyer, or you. Any share the buyer pays is added to their total and shown before they pay; your share comes out of your payout. Full details: https://docs.ketapay.com/payments/fees
 
 = Requirements =
 
