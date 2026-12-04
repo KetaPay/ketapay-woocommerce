@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.0-beta.3](https://github.com/KetaPay/ketapay-woocommerce/compare/v0.1.0-beta.2...v0.1.0-beta.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **copy:** bank transfer only and the real KetaPay fees ([#22](https://github.com/KetaPay/ketapay-woocommerce/issues/22)) ([b2be155](https://github.com/KetaPay/ketapay-woocommerce/commit/b2be155110012666b094986e10a14eae334df680))
+
 ## [0.1.0-beta.2](https://github.com/KetaPay/ketapay-woocommerce/compare/v0.1.0-beta.1...v0.1.0-beta.2) (2026-11-06)
 
 
