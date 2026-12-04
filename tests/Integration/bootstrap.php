@@ -14,7 +14,12 @@ if (!is_file($wpLoad)) {
 require dirname(__DIR__, 2) . '/vendor/autoload.php';
 require $wpLoad;
 
-if (!class_exists(\KetaPay\WooCommerce\Gateway::class, false) && !function_exists('WC')) {
-    fwrite(STDERR, "WooCommerce or the KetaPay plugin is not active.\n");
-    exit(1);
+// Both must be active in the tests site: with only WooCommerce, every gateway test fails on a
+// missing gateway instead of saying why. wp-env's afterStart activates them (.wp-env.json).
+$active = (array) get_option('active_plugins', []);
+foreach (['woocommerce/woocommerce.php' => 'WooCommerce', 'ketapay-woocommerce/ketapay-woocommerce.php' => 'The KetaPay plugin'] as $file => $name) {
+    if (!in_array($file, $active, true)) {
+        fwrite(STDERR, "$name is not active in the tests site. Run `npx wp-env run tests-cli wp plugin activate woocommerce ketapay-woocommerce`.\n");
+        exit(1);
+    }
 }
