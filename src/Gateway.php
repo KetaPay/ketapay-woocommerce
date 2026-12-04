@@ -57,7 +57,7 @@ final class Gateway extends \WC_Payment_Gateway
             'description' => [
                 'title' => __('Description', 'ketapay-woocommerce'),
                 'type' => 'textarea',
-                'default' => __('Pay by card or bank transfer. KetaPay holds your money until you confirm you received your order. KetaPay adds a 1.5% fee plus VAT.', 'ketapay-woocommerce'),
+                'default' => __('Pay by bank transfer. KetaPay holds your money until you confirm you received your order. Any KetaPay fee you pay is shown before you pay.', 'ketapay-woocommerce'),
             ],
             'account' => [
                 'title' => __('KetaPay account', 'ketapay-woocommerce'),
